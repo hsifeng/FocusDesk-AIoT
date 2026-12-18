@@ -1,0 +1,7 @@
+#pragma once
+// Copy this file to secrets.h. Never commit secrets.h.
+#define WIFI_SSID "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+#define THINGSPEAK_A_WRITE_KEY "YOUR_CHANNEL_A_WRITE_KEY"
+#define THINGSPEAK_B_READ_KEY "YOUR_CHANNEL_B_READ_KEY"
+#define THINGSPEAK_B_CHANNEL_ID "YOUR_CHANNEL_B_ID"

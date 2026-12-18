@@ -1,0 +1,7 @@
+{
+  "channel_a_id": "YOUR_CHANNEL_A_ID",
+  "channel_a_read_key": "YOUR_CHANNEL_A_READ_KEY",
+  "channel_b_id": "YOUR_CHANNEL_B_ID",
+  "channel_b_read_key": "YOUR_CHANNEL_B_READ_KEY",
+  "channel_b_write_key": "YOUR_CHANNEL_B_WRITE_KEY"
+}
